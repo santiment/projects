@@ -1,0 +1,21 @@
+{
+  "general": {
+    "slug": "ai4",
+    "ecosystem": "/Solana",
+    "name": "AI4",
+    "ticker": "AI4",
+    "description": "AI4 constrained-authority runtime, .ai4 agent identity resolution, and verifiable proof infrastructure by The Singulant.",
+    "website": "https://thesingulant.ai/"
+  },
+  "social": {
+    "twitter": "https://x.com/SingulantChain"
+  },
+  "development": {
+    "github_organizations": [
+      "TheSingulant"
+    ]
+  },
+  "blockchain": {
+    "contracts": []
+  }
+}
